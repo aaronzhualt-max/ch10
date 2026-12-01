@@ -33,8 +33,14 @@ public class FractionQuiz {
 		} else {
 			System.out.println("Wrong, the answer was " + answer);
 		}
+		
+		map = rand.nextInt(4);
+		computerF1 = new Fraction();
+		computerF2 = new Fraction();
 		System.out.println("What is " + computerF1 + " " + operators[map] + " " + computerF2 + "?");
 		input = in.nextLine();
+		userF = new Fraction(input);
+		answer = new Fraction(1, 1);
 		if (operators[map].equals("+")) {
 			answer = Fraction.add(computerF1, computerF2);
 		} else if (operators[map].equals("-")) {
@@ -50,8 +56,13 @@ public class FractionQuiz {
 			System.out.println("Wrong, the answer was " + answer);
 		}
 		
+		map = rand.nextInt(4);
+		computerF1 = new Fraction();
+		computerF2 = new Fraction();
 		System.out.println("What is " + computerF1 + " " + operators[map] + " " + computerF2 + "?");
 		input = in.nextLine();
+		userF = new Fraction(input);
+		answer = new Fraction(1, 1);
 		if (operators[map].equals("+")) {
 			answer = Fraction.add(computerF1, computerF2);
 		} else if (operators[map].equals("-")) {
@@ -68,3 +79,4 @@ public class FractionQuiz {
 		}
 	}
 }
+
